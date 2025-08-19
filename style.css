@@ -1,0 +1,259 @@
+/* TAGS */
+body {
+    background-color: rgb(200, 205, 205);
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 98vw;
+}
+
+figure {
+    display: flex;
+    align-items: center;
+}
+
+figcaption {
+    font-family: 'Lexend', sans-serif;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 500px;
+}
+
+main {
+    display: flex;
+    width: 98vw;
+    height: 86vh;
+}
+
+h4 {
+    font-family: 'Lexend', sans-serif;
+}
+
+.bottom_right img {
+    width: 140px;
+    height: 140px;
+}
+
+.bottom_left h1 {
+    font-family: 'Bagel Fat One', sans-serif;
+    text-align: center;
+
+}
+
+.bottom_left img {
+    width: 50px;
+    height: 50px;
+}
+
+.bottom_left figcaption {
+    font-family: 'Lexend', sans-serif;
+    font-weight: bold;
+}
+
+.bottom_left p {
+    font-family: 'Lexend', sans-serif;
+}
+
+a {
+    transition: 0.5s;
+}
+
+a:hover {
+    font-size: 23px;
+}
+
+
+
+
+
+/* CLASSES */
+.small_logo {
+    width: 50px;
+    height: 50px;
+}
+
+.links {
+    font-family: 'Lexend', sans-serif;
+    color: black;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+.left {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-around;
+    width: 68vw;
+    height: 85vh;
+}
+
+.top_left {
+    background-color: #ffde59;
+    width: 60vw;
+    height: 58vh;
+    border-radius: 15px;
+    box-shadow: 5px 5px 14px 0px rgba(0, 0, 0, 0.75);
+    -webkit-box-shadow: 5px 5px 14px 0px rgba(0, 0, 0, 0.75);
+    -moz-box-shadow: 5px 5px 14px 0px rgba(0, 0, 0, 0.75);
+}
+
+.bottom_left {
+    display: flex;
+    gap: 50px;
+    background-color: white;
+    width: 60vw;
+    height: 20vh;
+    border-radius: 15px;
+    box-shadow: 5px 5px 14px 0px rgba(0, 0, 0, 0.75);
+    -webkit-box-shadow: 5px 5px 14px 0px rgba(0, 0, 0, 0.75);
+    -moz-box-shadow: 5px 5px 14px 0px rgba(0, 0, 0, 0.75);
+}
+
+.start {
+    width: 100px;
+}
+
+.final {
+    width: 600px;
+}
+
+.top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: solid lightblue;
+    width: 599px;
+    height: 55px;
+}
+
+.bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: solid lightblue;
+    width: 599px;
+    height: 55px;
+}
+
+.ladinho {
+    display: flex;
+    align-items: center;
+}
+
+.right {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-around;
+    width: 39vw;
+    height: 85vh;
+}
+
+.top_right {
+    background-color: lightblue;
+    background-image: url('assets/chefe-removebg-preview.png');
+    background-position: 50% 100%;
+    background-size: 130px;
+    background-repeat: no-repeat;
+    width: 34vw;
+    height: 29vh;
+    border-radius: 15px;
+    box-shadow: 5px 5px 14px 0px rgba(0, 0, 0, 0.75);
+    -webkit-box-shadow: 5px 5px 14px 0px rgba(0, 0, 0, 0.75);
+    -moz-box-shadow: 5px 5px 14px 0px rgba(0, 0, 0, 0.75);
+}
+
+.bottom_right {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: lightsalmon;
+    width: 34vw;
+    height: 50vh;
+    border-radius: 15px;
+    box-shadow: 5px 5px 14px 0px rgba(0, 0, 0, 0.75);
+    -webkit-box-shadow: 5px 5px 14px 0px rgba(0, 0, 0, 0.75);
+    -moz-box-shadow: 5px 5px 14px 0px rgba(0, 0, 0, 0.75);
+}
+
+.biscoito {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 60vw;
+    height: 47vh;
+
+}
+
+.information_biscoito {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 60vw;
+    height: 10vh;
+}
+
+.information_p {
+    font-family: 'Lexend', sans-serif;
+}
+
+.information_h1 {
+    text-align: center;
+    font-family: 'Lexend', sans-serif;
+    color: white;
+
+}
+
+.big_logo {
+    width: 270px;
+    height: 270px;
+}
+
+.photos {
+    display: flex;
+    justify-content: space-between;
+    width: 170px;
+}
+
+.tittle {
+    font-family: 'Lexend', sans-serif;
+    text-align: center;
+}
+
+.exploradores {
+    padding: 0 150px 0 150px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.explore {
+    width: 70px;
+}
+
+.rolo {
+    width: 30px;
+    height: 30px;
+}
+
+.torta_tittle {
+    font-family: 'Bagel Fat One', sans-serif;
+    text-align: center;
+}
+
+.torta_paragraph {
+    font-family: 'Lexend', sans-serif;
+    text-align: center;
+}
